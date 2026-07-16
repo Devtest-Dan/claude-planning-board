@@ -1,0 +1,12 @@
+{
+  "name": "dan-tools",
+  "description": "Claude Code tools by Devtest-Dan — currently the planning-board plugin: per-project planning boards with live team threads, phase gates, and a portfolio dashboard.",
+  "owner": { "name": "Devtest-Dan" },
+  "plugins": [
+    {
+      "name": "planning-board",
+      "source": "./plugins/planning-board",
+      "description": "Self-hosted, single-file planning board per project: status-chipped cards with live discussion threads, phase gates, a load-bearing 'Answer these first' strip, LAN team access, a portfolio dashboard of all boards, and automatic template upgrades for every registered board."
+    }
+  ]
+}

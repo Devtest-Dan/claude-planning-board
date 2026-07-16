@@ -1,0 +1,6 @@
+{
+  "name": "planning-board",
+  "description": "Scaffold a self-hosted planning board into any project: cards with live team threads Claude answers in real time, question-gated roadmap phases, an auto-derived 'Answer these first' focus strip, portfolio dashboard, and versioned template upgrades that propagate to every registered board.",
+  "version": "2.0.0",
+  "author": { "name": "Devtest-Dan", "url": "https://github.com/Devtest-Dan" }
+}
